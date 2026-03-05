@@ -6,9 +6,9 @@ OUTPUT_FILE = "valid_subreddits.txt"
 
 # Reddit API setup
 reddit = praw.Reddit(
-    client_id="fp1W2PjSwq1nJvzEALBk4Q",
-        client_secret="Sjp00rV87jeCfQznYRAJwQPMvIso5A",
-        user_agent="extractingcities by u/Emotional_Leg882"
+    client_id="xxxx",
+        client_secret="xxx",
+        user_agent="extractingcities by u/xxx"
 )
 
 # Function to check subreddit existence
