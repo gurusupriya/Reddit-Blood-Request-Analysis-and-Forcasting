@@ -90,9 +90,9 @@ def load_city_subs(filename="valid_subreddits.txt"):
 # ---------------- REDDIT SCRAPER ---------------- #
 def scrape_blood_alerts():
     reddit = praw.Reddit(
-        client_id="fp1W2PjSwq1nJvzEALBk4Q",
-        client_secret="Sjp00rV87jeCfQznYRAJwQPMvIso5A",
-        user_agent="extractingcities by u/Emotional_Leg882"
+        client_id="xxxx",
+        client_secret="xxxxx",
+        user_agent="extracting by u/xxx"
     )
 
     results = []
